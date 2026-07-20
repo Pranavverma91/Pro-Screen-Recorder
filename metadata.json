@@ -1,0 +1,5 @@
+{
+  "name": "Pro Screen Recorder",
+  "description": "A lightweight web-based screen recording application supporting full-screen and region capture, configurable settings, and video export.",
+  "requestFramePermissions": ["display-capture", "microphone"]
+}
